@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "684626867619",
+    "project_id": "studiophoto-60f81",
+    "storage_bucket": "studiophoto-60f81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684626867619:android:127387886e0fe0505e9616",
+        "android_client_info": {
+          "package_name": "com.example.studio_photo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMlm1TDb6pIVpyxQOYhi4BlpJtNVBmH08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
